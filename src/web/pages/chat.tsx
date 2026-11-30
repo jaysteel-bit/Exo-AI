@@ -286,7 +286,7 @@ function TaskCards({
   return (
     <article
       className={`message message-assistant${grouped ? ' message-grouped' : ''}`}
-      aria-label="Nod"
+      aria-label="Exo"
       data-message-id={id}
       tabIndex={-1}
     >

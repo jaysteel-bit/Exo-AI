@@ -44,7 +44,7 @@ function PrivateFormFrame({
       {!embedded && (
         <a href="/" onClick={returnToChat} className="credential-brand" aria-label="Nod home">
           <BrandMark />
-          <span>Nod</span>
+          <span>Exo</span>
         </a>
       )}
       {children}

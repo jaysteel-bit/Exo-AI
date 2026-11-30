@@ -12,14 +12,23 @@ Exo AI is Exo Enterprise's agent orchestrator for Flow OS, forked from
 
 ## What this fork changes
 
-| File                                  | Change                                                             |
-| ------------------------------------- | ------------------------------------------------------------------ |
-| `.github/workflows/exo-ai-images.yml` | Builds server/browser/workspace images on GitHub runners → GHCR    |
-| `deployment/exo/compose.exo.yaml`     | Points the upstream self-host stack at those images; loopback only |
-| `REBRAND.md`                          | This file                                                          |
+| File                                                                          | Change                                                             |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| `.github/workflows/exo-ai-images.yml`                                         | Builds server/browser/workspace images on GitHub runners → GHCR    |
+| `deployment/exo/compose.exo.yaml`                                             | Points the upstream self-host stack at those images; loopback only |
+| `REBRAND.md`                                                                  | This file                                                          |
+| `src/web/theme.css`                                                           | Pink scale → iMessage blue (`#0a84ff`); sent messages blue + white |
+| `src/web/components/brand.tsx`                                                | `BrandMark` shows the Exo orb (`public/exo-orb.png`)               |
+| `src/web/styles.css`                                                          | `.brand-glyph-exo` (orb image, blue halo in dark mode)             |
+| `public/exo-orb.png`, `favicon.png`, `favicon.ico`, `apple-touch-icon.png`    | Exo orb icons (from `Desktop/exo charaters 2`)                     |
+| `index.html`, `public/connected.html`, `public/connection-loading.html`       | Title "Exo AI", orb mark, blue                                     |
+| `composer.tsx`, `composer-editor.ts`, `startup.tsx`                           | "Message Exo…" placeholder                                         |
+| `sidebar.tsx`, `chat.tsx`, `credentials.tsx`, `message.tsx`, `chat-tools.tsx` | Visible "Nod" labels → "Exo"                                       |
+| `browser-notifications.ts`, `attachment-frame.tsx`                            | Orb notification icon; blue link colour                            |
 
-The visual rebrand (name, logo, favicon, title) is not done yet. When it is, list each file here and keep upstream
-component names so merges stay clean.
+Visual rebrand done 2026-11-30 (Jay: Exo orb, "Message Exo", iMessage-blue accents). Variable and component names
+stay upstream's so merges stay clean. Not yet renamed: the assistant's self-introduction ("I'm Nod", in the server
+prompt), onboarding wordmark, docs site and desktop app.
 
 Upstream's own workflows are still in `.github/workflows/`. Its nightly schedules (`ci.yml`, `evals.yml`) will run on
 this repo and may fail without n8n's secrets. Disable them in the repo's Actions settings if they get noisy.

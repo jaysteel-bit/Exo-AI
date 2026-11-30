@@ -1,10 +1,11 @@
+// Exo AI: the Exo character orb replaces Nod's ring-and-dot mark (see REBRAND.md).
 export function BrandMark({ small = false }: { small?: boolean }) {
   return (
-    <span className={`brand-glyph ${small ? 'brand-glyph-small' : ''}`} aria-hidden="true">
-      <svg viewBox="0 0 32 32" fill="none">
-        <circle cx="16" cy="16" r="10" stroke="currentColor" strokeWidth="4" />
-        <circle cx="25" cy="6" r="4" fill="var(--brand-pink)" />
-      </svg>
+    <span
+      className={`brand-glyph brand-glyph-exo ${small ? 'brand-glyph-small' : ''}`}
+      aria-hidden="true"
+    >
+      <img src="/exo-orb.png" alt="" draggable={false} />
     </span>
   );
 }

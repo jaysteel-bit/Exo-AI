@@ -136,7 +136,7 @@ export async function setBrowserNotifications(
   try {
     notification = new window.Notification('Nod', {
       body: 'Notifications are on.',
-      icon: new URL('/nod-logo.png', window.location.origin).href,
+      icon: new URL('/exo-orb.png', window.location.origin).href,
       tag: key,
     });
   } catch {
@@ -203,7 +203,7 @@ export async function deliverBrowserNotification(
     );
     const notification = new window.Notification('Nod', {
       body: 'Nod has a new reply for you.',
-      icon: new URL('/nod-logo.png', window.location.origin).href,
+      icon: new URL('/exo-orb.png', window.location.origin).href,
       tag: key,
     });
     notification.onshow = () => {

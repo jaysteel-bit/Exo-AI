@@ -15,12 +15,14 @@
   --gray-80: #464646;
   --gray-85: #353535;
   --gray-90: #242424;
-  --pink-10: #ffe8ec;
-  --pink-20: #ffd0d9;
-  --pink-30: #ffbcca;
-  --brand-pink: #ff91ac;
-  --pink-70: #87003c;
-  --pink-80: #5a0026;
+  /* Exo AI: iMessage-blue accents in place of Nod's pink (REBRAND.md). The
+     variable names stay upstream's so merges stay clean. */
+  --pink-10: #e7f2ff;
+  --pink-20: #cfe5ff;
+  --pink-30: #a9d1ff;
+  --brand-pink: #0a84ff;
+  --pink-70: #0063d1;
+  --pink-80: #003a7a;
   --background: var(--white);
   --canvas: var(--background);
   --sidebar: #f5f5f5;
@@ -40,11 +42,11 @@
   --link: var(--accent);
   --link-hover: var(--pink-80);
   --primary: var(--brand-pink);
-  --primary-hover: var(--pink-20);
-  --primary-pressed: var(--pink-30);
-  --primary-foreground: var(--black);
-  --chat-sent: var(--pink-20);
-  --chat-sent-foreground: var(--black);
+  --primary-hover: #3399ff;
+  --primary-pressed: #0070e6;
+  --primary-foreground: #fff;
+  --chat-sent: var(--brand-pink);
+  --chat-sent-foreground: #fff;
   --control: var(--gray-15);
   --control-hover: var(--gray-10);
   --control-foreground: var(--foreground);
@@ -83,7 +85,7 @@
   --chart-8: var(--gray-50);
   --chart-9: var(--pink-20);
   --chart-10: var(--gray-60);
-  --chart-11: #44001b;
+  --chart-11: #00244d;
   --chart-12: var(--gray-30);
   --chart-line-1: var(--pink-70);
   --chart-line-2: var(--gray-70);
@@ -137,8 +139,8 @@
   --accent: var(--brand-pink);
   --accent-soft: var(--pink-80);
   --accent-border: var(--pink-70);
-  --chat-sent: var(--pink-80);
-  --chat-sent-foreground: var(--white);
+  --chat-sent: var(--brand-pink);
+  --chat-sent-foreground: #fff;
   --control: color-mix(in srgb, var(--white) 12%, transparent);
   --control-hover: color-mix(in srgb, var(--white) 20%, transparent);
   --control-active: color-mix(in srgb, var(--white) 16%, transparent);
