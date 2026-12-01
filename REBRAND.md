@@ -27,8 +27,9 @@ Exo AI is Exo Enterprise's agent orchestrator for Flow OS, forked from
 | `browser-notifications.ts`, `attachment-frame.tsx`                            | Orb notification icon; blue link colour                            |
 
 Visual rebrand done 2026-11-30 (Jay: Exo orb, "Message Exo", iMessage-blue accents). Variable and component names
-stay upstream's so merges stay clean. Not yet renamed: the assistant's self-introduction ("I'm Nod", in the server
-prompt), onboarding wordmark, docs site and desktop app.
+stay upstream's so merges stay clean. The assistant calls itself Exo: `src/runtime/prompt.ts` (identity line; other
+"Nod" mentions there name real screens and buttons) and `src/server/onboarding-suggestions.ts` (greeting and suggestion
+prompt). Not yet renamed: onboarding wordmark, docs site, desktop app, `evals/src/product-style.ts`.
 
 Upstream's own workflows are still in `.github/workflows/`. Its nightly schedules (`ci.yml`, `evals.yml`) will run on
 this repo and may fail without n8n's secrets. Disable them in the repo's Actions settings if they get noisy.
